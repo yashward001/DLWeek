@@ -7,3 +7,5 @@ stable-baselines3
 torch
 transformers
 shimmy
+streamlit
+plotly

@@ -137,6 +137,13 @@ StraddleAI is an AI-powered trading strategy that implements a **Long Straddle O
 
 ![image](https://github.com/user-attachments/assets/aba32ac6-d525-46dd-940d-9f2294b515df)
 
+### Interactive Dashboard
+
+- A Streamlit dashboard (`app.py`) ships with the project.
+- Visualizes price action, Bollinger Bands, RSI, volume, equity curve, and strategy callouts.
+- Toggle between the bundled indicator snapshot or an optional live Alpha Vantage pull (free tier).
+- Risk-aware guidance summarises position sizing and stop/take-profit suggestions.
+
 ##  Features
 
 - **Stock Price Chart (24h)**  
@@ -191,6 +198,11 @@ pip install -r requirements.txt
 ### Running the Trading Bot
 ```sh
 python main.py --mode live --config config.yaml
+```
+
+### Launching the Dashboard
+```sh
+streamlit run app.py
 ```
 
 ### Running Backtests
